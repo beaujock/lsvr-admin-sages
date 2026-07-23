@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SAGES (Système d'Aide à la Gestion d'Etablissements Scolaires) - Complexe Scolaire Le Savoir",
-  description: "Comprehensive management platform for K-12 schools",
+  title: " Administration - Complexe Scolaire Le Savoir",
+  description: "SAGES (Système d'Aide à la Gestion d'Etablissements Scolaires)",
 };
 
 export default function RootLayout({
@@ -34,7 +34,7 @@ export default function RootLayout({
             {/* Top: Logo & Branding */}
             <div>
               <div className="h-16 flex items-center gap-3 px-6 border-b border-slate-800">
-                <span className="bg-indigo-600 rounded-lg text-white">
+                <span className="rounded-lg text-white">
                   <Image
                                 className="dark:invert"
                                 src="/leSavoir-Logo.jpg"
@@ -145,7 +145,7 @@ export default function RootLayout({
             </header>
 
             {/* Main Application Body Container */}
-            <main className="flex-1 overflow-y-auto bg-slate-50 p-6">
+            <main className="flex-1 overflow-y-auto bg-white p-6">
               <div className="max-w-7xl mx-auto w-full">
                 {children}
               </div>
